@@ -103,7 +103,8 @@ export default function DeleteDeckButton({
   }
 
   return (
-    <div className="mt-3">
+    // <div className="mt-3">
+    <div>
       <button
         type="button"
         onClick={handleDelete}

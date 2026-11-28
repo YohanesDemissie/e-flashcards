@@ -11,6 +11,7 @@ import { connection } from "next/server";
 import DeleteFlashcardButton from "@/components/delete-flashcard-button";
 import EditFlashcardButton from "@/components/edit-flashcard-button";
 import ReorderFlashcardsButton from "@/components/reorder-flashcards-button";
+import EditDeckButton from "@/components/edit-deck-button";
 
 type DeckPageProps = {
   params: Promise<{ id: string }>;
@@ -164,6 +165,12 @@ async function DeckContent({ params }: DeckPageProps) {
             <span className="rounded-full bg-white/70 px-4 py-2 text-xs">
                 Created {formatCreatedDate(deck.created_at)}
             </span>
+            <EditDeckButton
+                deckId={deck.id}
+                deckTitle={deck.title}
+                deckDescription={deck.description}
+                deckSubject={deck.subject}
+            />
           </div>
         </section>
 

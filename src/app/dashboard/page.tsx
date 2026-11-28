@@ -6,6 +6,7 @@ import SignOutButton from "@/components/sign-out-button";
 import CreateDeckButton from "@/components/create-deck-button";
 import { formatCreatedDate } from "@/lib/format-date";
 import DeleteDeckButton from "@/components/delete-deck-button";
+import EditDeckButton from "@/components/edit-deck-button";
 
 type Deck = {
   id: string;
@@ -245,10 +246,19 @@ async function DashboardContent() {
                         </p>
                         </Link>
 
-                        <DeleteDeckButton
-                        deckId={deck.id}
-                        deckTitle={deck.title}
-                        />
+                        <div className="mt-3 flex flex-wrap items-center gap-2">
+                          <EditDeckButton
+                            deckId={deck.id}
+                            deckTitle={deck.title}
+                            deckDescription={deck.description}
+                            deckSubject={deck.subject}
+                          />
+
+                          <DeleteDeckButton
+                            deckId={deck.id}
+                            deckTitle={deck.title}
+                          />
+                        </div>
                     </div>
                 ))}
 

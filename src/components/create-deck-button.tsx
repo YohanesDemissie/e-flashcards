@@ -120,7 +120,8 @@ export default function CreateDeckButton() {
             role="dialog"
             aria-modal="true"
             aria-labelledby="create-deck-title"
-            className="w-full max-w-lg rounded-3xl bg-[#F7F3EA] p-7 shadow-2xl sm:p-9"
+            // className="w-full max-w-lg rounded-3xl bg-[#F7F3EA] p-7 shadow-2xl sm:p-9"
+            className="my-auto w-full max-w-lg rounded-3xl bg-[#F7F3EA] p-7 shadow-2xl sm:p-9"
           >
             <div className="flex items-start justify-between gap-4">
               <div>
