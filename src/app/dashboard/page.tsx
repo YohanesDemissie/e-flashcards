@@ -217,7 +217,7 @@ async function DashboardContent() {
                 {decks.map((deck, index) => (
                     <div
                         key={deck.id}
-                        className="rounded-2xl border border-[#253D35]/10 bg-white p-6 transition hover:-translate-y-1 hover:shadow-md"
+                        className="rounded-2xl border border-[#253D35]/10 bg-white p-6 transition duration-200 hover:-translate-y-1 hover:shadow-md"
                     >
                         <Link
                         href={`/dashboard/decks/${deck.id}`}
